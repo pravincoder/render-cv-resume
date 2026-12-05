@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Pravin Maurya
+  headline: Forward Deployed Engineer
+  location: Mumbai, India
+  phone: "+91 84595 77542"
+  email: pravincoder@gmail.com
+  social_networks:
+    - network: GitHub
+      username: Pravincoder
+    - network: LinkedIn
+      username: Pravincoder
+  sections:
+    summary:
+      - I take a feature from a requirement to software a clinic is actually running. Most days that means Python services, API integrations, deployments, and an AI model when the product needs one.
+
+    skills:
+      - label: Backend and APIs
+        details: Python, Flask, Django, FastAPI, REST APIs, SQL
+      - label: Cloud and deployment
+        details: AWS (EC2, Lambda, ECR), Docker, Git, Linux
+      - label: Product
+        details: Next.js, React, Contentful, Razorpay, MongoDB
+      - label: AI in the product
+        details: RAG, YOLO, SAM, ONNX, CrewAI
+
+    experience:
+      - company: Kan Innovations
+        position: AI/ML Engineer
+        location: Mumbai, India
+        start_date: 2025-10
+        end_date: present
+        highlights:
+          - Built an auto-updater with backups and rollback, and rolled it out to 100+ devices. No failed updates reported.
+          - Wrote Flask and Django APIs that connect Afora and Ezra Plus with cloud services and the AI workflows.
+          - Shipped the foot-image models into that product. YOLO for ulcers, corns, and calluses, SAM segmentation, and ONNX inference.
+          - Keep Vidur's report generator running in the same apps. Each report covers 9–12 tests, at about ₹6–9 to generate.
+          - Run AWS deploys and production support on EC2, Lambda, and ECR, and cut usage so the same jobs cost less.
+      - company: Kan Innovations
+        position: AI/ML Intern
+        location: Mumbai, India
+        start_date: 2025-05
+        end_date: 2025-10
+        highlights:
+          - Built Python features for the desktop and web healthcare apps, including the retrieval flow behind 10,000+ medical reports.
+          - Those remarks used to be written by hand. Automating them cut that analysis time by 60–80%.
+      - company: Future Easy
+        position: Python Developer
+        start_date: 2023-08
+        end_date: 2023-12
+        highlights:
+          - Built Python workflows for academic documents longer than 1,000 pages.
+
+    projects:
+      - name: Cybertronix Platform
+        highlights:
+          - Web platform in Next.js and React, with Contentful, Razorpay, and MongoDB. 5,105 registered users, about 4,005 of them paid.
+      - name: MNA Business Management
+        highlights:
+          - Desktop app, built with a collaborator, for employee records and financial clients.
+      - name: Stock Analysis Platform
+        highlights:
+          - Multi-agent stock analysis with a Flask backend, a Next.js frontend, and CrewAI workflows.
+
+    education:
+      - institution: Universal College of Engineering
+        area: Computer Engineering
+        degree: B.E.
+        location: Mumbai, India
+        start_date: 2021
+        end_date: 2025
+
+    leadership:
+      - bullet: Technical Head, Entrepreneurship Cell (2022-2024). AIR 8 in the National Entrepreneurship Challenge, IIT Bombay (2022-23).
+      - bullet: Head of Machine Learning, Google Developer Student Club (2023-2024). Mentored 100+ students and ran hands-on sessions on machine learning and generative AI.
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.48in
+    bottom_margin: 0.42in
+    left_margin: 0.58in
+    right_margin: 0.58in
+    show_footer: false
+    show_top_note: false
+  colors:
+    name: rgb(0, 45, 95)
+    headline: rgb(10, 102, 194)
+    connections: rgb(40, 40, 40)
+    section_titles: rgb(0, 45, 95)
+    links: rgb(10, 102, 194)
+  typography:
+    alignment: left
+    line_spacing: 0.52em
+    font_size:
+      name: 22pt
+      headline: 10.5pt
+      body: 10pt
+      connections: 9.5pt
+  header:
+    space_below_name: 0.2cm
+    space_below_headline: 0.2cm
+    space_below_connections: 0.25cm
+    connections:
+      phone_number_format: international
+      separator: " | "
+      show_icons: false
+      display_urls_instead_of_usernames: true
+      space_between_connections: 0.25cm
+  section_titles:
+    space_above: 0.32cm
+    space_below: 0.12cm
+  sections:
+    space_between_regular_entries: 0.65em
+    space_between_text_based_entries: 0.2em
+    show_time_spans_in: []
+
+locale:
+  language: english
+
+settings:
+  current_date: today
+  pdf_title: Pravin Maurya - Forward Deployed Engineer
+  bold_keywords:
+    - YOLO
+    - SAM
+    - ONNX
+    - CrewAI
+  render_command:
+    output_folder: rendercv_output/forward_deployed_engineer
