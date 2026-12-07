@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>
+        
+    </title>
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.1/github-markdown-light.min.css"
+        integrity="sha512-Pmhg2i/F7+5+7SsdoUqKeH7UAZoVMYb1sxGOoJ0jWXAEHP0XV2H4CITyK267eHWp2jpj7rtqWNkmEOw1tNyYpg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.css" integrity="sha384-PDbUeNCuE6bOPudPOgFyIUEy3UJawJVwr3XlGO90FIuf5qNIoTLSgOJo/dC2ZXV/" crossorigin="anonymous">
+
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/katex.min.js" integrity="sha384-VkqWq8xtm5YQk1BBXczQ8/Sx+DlCzF8cuS43bZwmtVXzRFtyLTqTCdP7MKmKo+KN" crossorigin="anonymous"></script>
+
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.12/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {delimiters: [{ left: '$$',  right: '$$',  display: false }]});"></script>
+    <style>
+        .markdown-body {
+            box-sizing: border-box;
+            min-width: 200px;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 45px;
+        }
+
+        @media (max-width: 767px) {
+            .markdown-body {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <article class="markdown-body">
+        <h1>Pravin Maurya's CV</h1>
+        <ul>
+        <li>Phone: +91 84595 77542</li>
+        <li>Email: <a href="mailto:pravincoder@gmail.com">pravincoder@gmail.com</a></li>
+        <li>Location: Mumbai, India</li>
+        </ul>
+        <h1>Summary</h1>
+        <p>ML engineer who trains models and ships them in a running product. At Kan that is YOLO detection and SAM segmentation of foot ulcers, served with ONNX. I also fine-tune language models and build the retrieval behind clinical reports.</p>
+        <h1>Skills</h1>
+        <p><strong>Languages:</strong> Python</p>
+        <p><strong>ML:</strong> PyTorch, TensorFlow, scikit-learn, NumPy, Pandas</p>
+        <p><strong>Deep learning:</strong> CNNs, YOLO, SAM, object detection, image classification, ONNX, Transformers, Hugging Face, LoRA / PEFT</p>
+        <p><strong>Retrieval:</strong> embeddings, Sentence Transformers, RAG, Pinecone, FAISS</p>
+        <p><strong>Serving:</strong> Docker, Git, Linux, AWS (EC2, Lambda, ECR, S3)</p>
+        <h1>Experience</h1>
+        <h2><strong>Kan Innovations</strong>, AI/ML Engineer</h2>
+        <p>Mumbai, India</p>
+        <p>Oct 2025 – present</p>
+        <p>1 year 3 months</p>
+        <ul>
+        <li>
+        <p>Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.</p>
+        </li>
+        <li>
+        <p>Built the retrieval behind Vidur, the pipeline that writes clinical remarks. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.</p>
+        </li>
+        <li>
+        <p>When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.</p>
+        </li>
+        </ul>
+        <h2><strong>Kan Innovations</strong>, AI/ML Intern</h2>
+        <p>Mumbai, India</p>
+        <p>May 2025 – Oct 2025</p>
+        <p>6 months</p>
+        <ul>
+        <li>
+        <p>Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.</p>
+        </li>
+        <li>
+        <p>Automated insights that used to be written by hand, cutting that analysis time by 60–80%.</p>
+        </li>
+        <li>
+        <p>Flask on the device serves the local model. On AWS, worked with Lambda, EC2, S3, and ECR around inference and storage, and fixed production bugs.</p>
+        </li>
+        </ul>
+        <h2><strong>Future Easy</strong>, Python Developer</h2>
+        <p>Aug 2023 – Dec 2023</p>
+        <p>5 months</p>
+        <ul>
+        <li>Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.</li>
+        </ul>
+        <h1>Projects</h1>
+        <h2><strong><a href="https://github.com/pravincoder/Nyay-LLM">Nyay-LLM</a></strong></h2>
+        <p>Fine-tuned a 7B model to explain Indian statutes and court procedure in plain language, for a Smart India Hackathon problem.</p>
+        <ul>
+        <li>
+        <p>A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.</p>
+        </li>
+        <li>
+        <p>Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, <a href="https://huggingface.co/Pravincoder/nyay-llm-7b-gguf">nyay-llm-7b-gguf</a>. The same 50 held-out prompts compare the fine-tune with the untouched base model.</p>
+        </li>
+        </ul>
+        <h2><strong><a href="https://github.com/pravincoder/Rag-Recommendation-System">SHL Assessment Retrieval</a></strong></h2>
+        <p>Semantic search over an assessment catalogue, scored with standard retrieval metrics.</p>
+        <ul>
+        <li>
+        <p>Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.</p>
+        </li>
+        <li>
+        <p>Measured quality with Recall@K and MAP@K.</p>
+        </li>
+        </ul>
+        <h1>Education</h1>
+        <h2><strong>Universal College of Engineering, University of Mumbai</strong></h2>
+        <p>Mumbai, India</p>
+        <p>2021 – 2025</p>
+        <p>B.E. in Computer Engineering</p>
+        <h1>Leadership &amp; Achievements</h1>
+        <ul>
+        <li>
+        <p>Head of Machine Learning, Google Developer Student Club (2023–2024). Mentored 100+ students and ran hands-on ML and Generative AI sessions.</p>
+        </li>
+        <li>
+        <p>Technical Head, Entrepreneurship Cell (2022–2024). AIR 8, National Entrepreneurship Challenge, IIT Bombay (2022–23).</p>
+        </li>
+        <li>
+        <p>IIT Bombay Eureka Round 2 participant, for our pitch deck and idea.</p>
+        </li>
+        </ul>
+    </article>
+</body>
+
+</html>

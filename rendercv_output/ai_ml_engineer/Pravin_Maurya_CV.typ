@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 4,
+    day: 7,
   ),
 )
 
@@ -101,11 +101,11 @@
 
 == Summary
 
-AI Engineer with hands-on experience building, optimizing, and deploying production AI systems across Computer Vision, NLP, and Generative AI. Built Vidur, a healthcare RAG pipeline that has generated 2,500+ reports at approximately ₹6–₹9 per report, and deployed YOLO-based detection models for clinical applications. Experienced in LLM fine-tuning (LoRA), SAM-based segmentation, ONNX inference optimization, multi-agent architectures, and AWS-based AI deployment, with a focus on production reliability, model performance, and cost efficiency.
+AI Engineer experienced in building and deploying Generative AI applications, from experimentation to production. Built Vidur, a healthcare RAG pipeline for clinical reports. Also experienced in LLM fine-tuning, multi-agent systems, MCP integrations, computer vision, and model deployment.
 
 == Skills
 
-#strong[Languages:] Python
+#strong[Languages:] Python, JavaScript, TypeScript
 
 #strong[ML & AI:] PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Transformers, Hugging Face
 
@@ -123,17 +123,17 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
   [
     #strong[Kan Innovations], AI\/ML Engineer
 
-    - Built Vidur, an end-to-end RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
+    - Built Vidur, a RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
 
-    - New software can be onboarded onto Vidur. Every remark is saved with the clinician's feedback so it can be used later for fine-tuning and reinforcement learning.
+    - A new clinic application can be connected to Vidur without a new pipeline. When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.
 
-    - Wired MCP into those clinical workflows and built multi-agent setups on top of them. Lifted model accuracy by 25\% through data processing, hyperparameter tuning, and LoRA fine-tuning.
+    - Connected those clinical tools with MCP, and used more than one agent when a single model call was not enough for the report.
 
-    - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. Trained models are converted to ONNX and served from a production inference server.
+    - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.
 
-    - Set up the privacy layer. Device-to-server traffic is encrypted, and patient identifiers are hashed so a patient can be re-identified only from the same computer. The practice is HIPAA-aligned.
+    - Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.
 
-    - Built an auto-updater for the whole product suite, including Afora and Ezra Plus, with a backup before every update. It runs on 100+ devices, and no failed update has been recorded.
+    - Built an updater for Afora, Ezra Plus, and the rest of the suite. It saves a backup before each update. It is on 100+ devices, and no failed update was reported from that rollout.
 
   ],
   [
@@ -177,7 +177,7 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
   [
     #strong[Future Easy], Python Developer
 
-    - Built NLP search over academic documents, including files longer than 1,000 pages, using chunking, embeddings, and semantic retrieval, with the retrieval latency tuned.
+    - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
 
   ],
   [
@@ -194,13 +194,13 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
 
 #regular-entry(
   [
-    #strong[#link("https://huggingface.co/Pravincoder/pythia-legal-llm-v4")[Pythia Legal Fine-Tune]]
+    #strong[#link("https://github.com/pravincoder/Nyay-LLM")[Nyay-LLM]]
 
-    #summary[Fine-tune of a Pythia model on Indian legal documents I curated, published on Hugging Face, with a second run on medical data.]
+    #summary[Fine-tuned a 7B model to explain Indian statutes and court procedure in plain language, for a Smart India Hackathon problem.]
 
-    - Trained with LoRA and mixed precision, with experiment tracking and reproducible runs.
+    - A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.
 
-    - Published the legal model, the dataset, and the training scripts.
+    - Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, #link("https://huggingface.co/Pravincoder/nyay-llm-7b-gguf")[nyay-llm-7b-gguf]. The same 50 held-out prompts compare the fine-tune with the untouched base model.
 
   ],
   [
@@ -211,11 +211,11 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
   [
     #strong[#link("https://github.com/Pravincoder/Stock_Guru")[Stock Guru AI]]
 
-    #summary[Multi-agent system that turns live market data and technical indicators into stock reports.]
+    #summary[CrewAI agents that read a live market and write a stock report.]
 
-    - CrewAI agents read live prices and indicators. Directional accuracy was 85\%.
+    - The agents pull price, volume, and technical indicators, then turn that into a report a person can read.
 
-    - Kept the agent API calls cheap.
+    - Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.
 
   ],
   [
@@ -241,11 +241,11 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
   [
     #strong[MNA Valuation]
 
-    #summary[Valuation system for live engagements, with a read-only MCP connector for Claude Desktop and Codex.]
+    #summary[Valuation system for live engagements, designed with a friend. My part was the workflow and who is allowed to act at each step.]
 
-    - The connector answers questions on live work, including project status, pending sign-offs, documents, and activity. It cannot create, edit, or approve anything.
+    - A maker drafts, a reviewer checks, and a signer signs off. The server refuses a step that was skipped.
 
-    - Owned role-based access along the engagement chain. A maker drafts, a reviewer checks, and a signer signs off. The server blocks a skipped step.
+    - The system also has a read-only MCP connector for Claude Desktop and Codex. It can answer on project status, pending sign-offs, documents, and activity. It cannot create, edit, or approve.
 
   ],
   [
@@ -277,4 +277,4 @@ AI Engineer with hands-on experience building, optimizing, and deploying product
 
 - IIT Bombay Eureka Round 2 participant, for our pitch deck and idea.
 
-- Contributed to #link("https://github.com/crewAIInc/crewAI-examples")[crewAIInc\/crewAI-examples], the official examples repo maintained by CrewAI's creator.
+- Merged pull request to crewAI-examples: #link("https://github.com/crewAIInc/crewAI-examples/pull/187")[PR 187]. Added the missing expected\_output on the starter template and a README for Crew, Task, and Agent.

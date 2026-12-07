@@ -10,21 +10,21 @@
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
-  page-top-margin: 0.48in,
-  page-bottom-margin: 0.42in,
-  page-left-margin: 0.58in,
-  page-right-margin: 0.58in,
-  page-show-footer: false,
+  page-top-margin: 0.6in,
+  page-bottom-margin: 0.55in,
+  page-left-margin: 0.65in,
+  page-right-margin: 0.65in,
+  page-show-footer: true,
   page-show-top-note: false,
   colors-body: rgb(0, 0, 0),
   colors-name: rgb(0, 45, 95),
   colors-headline: rgb(10, 102, 194),
-  colors-connections: rgb(40, 40, 40),
+  colors-connections: rgb(30, 30, 30),
   colors-section-titles: rgb(0, 45, 95),
   colors-links: rgb(10, 102, 194),
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
-  typography-line-spacing: 0.52em,
+  typography-line-spacing: 0.55em,
   typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
   typography-font-family-body: "Source Sans 3",
@@ -32,10 +32,10 @@
   typography-font-family-headline: "Source Sans 3",
   typography-font-family-connections: "Source Sans 3",
   typography-font-family-section-titles: "Source Sans 3",
-  typography-font-size-body: 10pt,
+  typography-font-size-body: 10.5pt,
   typography-font-size-name: 22pt,
-  typography-font-size-headline: 10.5pt,
-  typography-font-size-connections: 9.5pt,
+  typography-font-size-headline: 11pt,
+  typography-font-size-connections: 10pt,
   typography-font-size-section-titles: 1.4em,
   typography-small-caps-name: false,
   typography-small-caps-headline: false,
@@ -49,21 +49,21 @@
   links-show-external-link-icon: false,
   header-alignment: center,
   header-photo-width: 3.5cm,
-  header-space-below-name: 0.2cm,
-  header-space-below-headline: 0.2cm,
-  header-space-below-connections: 0.25cm,
+  header-space-below-name: 0.7cm,
+  header-space-below-headline: 0.7cm,
+  header-space-below-connections: 0.7cm,
   header-connections-hyperlink: true,
   header-connections-show-icons: false,
-  header-connections-display-urls-instead-of-usernames: true,
+  header-connections-display-urls-instead-of-usernames: false,
   header-connections-separator: " | ",
-  header-connections-space-between-connections: 0.25cm,
+  header-connections-space-between-connections: 0.35cm,
   section-titles-type: "with_partial_line",
   section-titles-line-thickness: 0.5pt,
-  section-titles-space-above: 0.32cm,
-  section-titles-space-below: 0.12cm,
+  section-titles-space-above: 0.45cm,
+  section-titles-space-below: 0.2cm,
   sections-allow-page-break: true,
-  sections-space-between-text-based-entries: 0.2em,
-  sections-space-between-regular-entries: 0.65em,
+  sections-space-between-text-based-entries: 0.3em,
+  sections-space-between-regular-entries: 1.2em,
   entries-date-and-location-width: 4.15cm,
   entries-side-space: 0.2cm,
   entries-space-between-columns: 0.1cm,
@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 4,
+    day: 7,
   ),
 )
 
@@ -94,24 +94,26 @@
   [Mumbai, India],
   [#link("tel:+91-84595-77542", icon: false, if-underline: false, if-color: false)[+91 84595 77542]],
   [#link("mailto:pravincoder@gmail.com", icon: false, if-underline: false, if-color: false)[pravincoder\@gmail.com]],
-  [#link("https://github.com/Pravincoder", icon: false, if-underline: false, if-color: false)[github.com\/Pravincoder]],
-  [#link("https://linkedin.com/in/Pravincoder", icon: false, if-underline: false, if-color: false)[linkedin.com\/in\/Pravincoder]],
+  [#link("https://github.com/Pravincoder", icon: false, if-underline: false, if-color: false)[GitHub]],
+  [#link("https://linkedin.com/in/Pravincoder", icon: false, if-underline: false, if-color: false)[LinkedIn]],
 )
 
 
 == Summary
 
-I take a feature from a requirement to software a clinic is actually running. Most days that means Python services, API integrations, deployments, and an AI model when the product needs one.
+I take a feature from a clinic's requirement to software that is actually running. That means connecting their application to Vidur, shipping updates to devices, and keeping the APIs and models up.
 
 == Skills
 
-#strong[Backend and APIs:] Python, Flask, Django, FastAPI, REST APIs, SQL
+#strong[Languages:] Python, JavaScript, TypeScript
 
-#strong[Cloud and deployment:] AWS (EC2, Lambda, ECR), Docker, Git, Linux
+#strong[Backend:] Flask, Django, FastAPI, REST APIs
 
-#strong[Product:] Next.js, React, Contentful, Razorpay, MongoDB
+#strong[Deployment:] Docker, GitHub Actions, Git, Linux, AWS (EC2, Lambda, ECR, S3, DynamoDB)
 
-#strong[AI in the product:] RAG, #strong[YOLO], #strong[SAM], #strong[ONNX], #strong[CrewAI]
+#strong[Product:] Next.js, React, MongoDB, Razorpay, Contentful
+
+#strong[In the product:] RAG, MCP, YOLO, SAM, ONNX
 
 == Experience
 
@@ -119,21 +121,23 @@ I take a feature from a requirement to software a clinic is actually running. Mo
   [
     #strong[Kan Innovations], AI\/ML Engineer
 
-    - Built an auto-updater with backups and rollback, and rolled it out to 100+ devices. No failed updates reported.
+    - A new clinic application can be connected to Vidur without a new pipeline. Vidur has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
 
-    - Wrote Flask and Django APIs that connect Afora and Ezra Plus with cloud services and the AI workflows.
+    - Built an updater for Afora, Ezra Plus, and the rest of the suite. It saves a backup before each update. It is on 100+ devices, and no failed update was reported from that rollout.
 
-    - Shipped the foot-image models into that product. #strong[YOLO] for ulcers, corns, and calluses, #strong[SAM] segmentation, and #strong[ONNX] inference.
+    - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into those same patient workflows. The models are converted to ONNX and served from a production inference server.
 
-    - Keep Vidur's report generator running in the same apps. Each report covers 9–12 tests, at about ₹6–9 to generate.
-
-    - Run AWS deploys and production support on EC2, Lambda, and ECR, and cut usage so the same jobs cost less.
+    - Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.
 
   ],
   [
     Mumbai, India
 
     Oct 2025 – present
+
+    
+
+    1 year 3 months
 
   ],
 )
@@ -142,15 +146,23 @@ I take a feature from a requirement to software a clinic is actually running. Mo
   [
     #strong[Kan Innovations], AI\/ML Intern
 
-    - Built Python features for the desktop and web healthcare apps, including the retrieval flow behind 10,000+ medical reports.
+    - Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.
 
-    - Those remarks used to be written by hand. Automating them cut that analysis time by 60–80\%.
+    - Automated insights that used to be written by hand, cutting that analysis time by 60–80\%.
+
+    - Built the API service connecting Afora and Ezra Plus to local and cloud software. Flask runs on the device. Django in the cloud controls each client's API link.
+
+    - On AWS, worked with Lambda, EC2, DynamoDB, S3, and ECR. Fixed production bugs and cut unused cost.
 
   ],
   [
     Mumbai, India
 
     May 2025 – Oct 2025
+
+    
+
+    6 months
 
   ],
 )
@@ -159,11 +171,15 @@ I take a feature from a requirement to software a clinic is actually running. Mo
   [
     #strong[Future Easy], Python Developer
 
-    - Built Python workflows for academic documents longer than 1,000 pages.
+    - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
 
   ],
   [
     Aug 2023 – Dec 2023
+
+    
+
+    5 months
 
   ],
 )
@@ -174,7 +190,9 @@ I take a feature from a requirement to software a clinic is actually running. Mo
   [
     #strong[Cybertronix Platform]
 
-    - Web platform in Next.js and React, with Contentful, Razorpay, and MongoDB. 5,105 registered users, about 4,005 of them paid.
+    #summary[Web product for a training program, from signup through payment.]
+
+    - Built it in Next.js and React, with Contentful, Razorpay, and MongoDB. 5,105 people registered, and about 4,005 of them paid.
 
   ],
   [
@@ -183,9 +201,13 @@ I take a feature from a requirement to software a clinic is actually running. Mo
 
 #regular-entry(
   [
-    #strong[MNA Business Management]
+    #strong[MNA Valuation]
 
-    - Desktop app, built with a collaborator, for employee records and financial clients.
+    #summary[Valuation system for live engagements, designed with a friend. My part was the workflow and who is allowed to act at each step.]
+
+    - A maker drafts, a reviewer checks, and a signer signs off. The server refuses a step that was skipped.
+
+    - The system also has a read-only MCP connector for Claude Desktop and Codex. It can answer on project status, pending sign-offs, documents, and activity. It cannot create, edit, or approve.
 
   ],
   [
@@ -194,9 +216,13 @@ I take a feature from a requirement to software a clinic is actually running. Mo
 
 #regular-entry(
   [
-    #strong[Stock Analysis Platform]
+    #strong[#link("https://github.com/Pravincoder/Stock_Guru")[Stock Guru AI]]
 
-    - Multi-agent stock analysis with a Flask backend, a Next.js frontend, and #strong[CrewAI] workflows.
+    #summary[CrewAI agents that read a live market and write a stock report.]
+
+    - The agents pull price, volume, and technical indicators, then turn that into a report a person can read.
+
+    - Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.
 
   ],
   [
@@ -207,7 +233,9 @@ I take a feature from a requirement to software a clinic is actually running. Mo
 
 #education-entry(
   [
-    #strong[Universal College of Engineering], Computer Engineering
+    #strong[Universal College of Engineering, University of Mumbai]
+
+    B.E. in Computer Engineering
 
   ],
   [
@@ -216,13 +244,14 @@ I take a feature from a requirement to software a clinic is actually running. Mo
     2021 – 2025
 
   ],
-  degree-column: [
-    #strong[B.E.]
-  ],
 )
 
-== Leadership
+== Leadership & Achievements
 
-- Technical Head, Entrepreneurship Cell (2022-2024). AIR 8 in the National Entrepreneurship Challenge, IIT Bombay (2022-23).
+- Head of Machine Learning, Google Developer Student Club (2023–2024). Mentored 100+ students and ran hands-on ML and Generative AI sessions.
 
-- Head of Machine Learning, Google Developer Student Club (2023-2024). Mentored 100+ students and ran hands-on sessions on machine learning and generative AI.
+- Technical Head, Entrepreneurship Cell (2022–2024). AIR 8, National Entrepreneurship Challenge, IIT Bombay (2022–23).
+
+- IIT Bombay Eureka Round 2 participant, for our pitch deck and idea.
+
+- Merged pull request to crewAI-examples: #link("https://github.com/crewAIInc/crewAI-examples/pull/187")[PR 187]. Added the missing expected\_output on the starter template and a README for Crew, Task, and Agent.

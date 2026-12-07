@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Pravin Maurya
+  headline: ML Engineer
+  location: Mumbai, India
+  phone: "+91 84595 77542"
+  email: pravincoder@gmail.com
+  custom_connections:
+    - placeholder: GitHub
+      url: https://github.com/Pravincoder
+      fontawesome_icon: github
+    - placeholder: LinkedIn
+      url: https://linkedin.com/in/Pravincoder
+      fontawesome_icon: linkedin
+  sections:
+    summary:
+      - ML engineer who trains models and ships them in a running product. At Kan that is YOLO detection and SAM segmentation of foot ulcers, served with ONNX. I also fine-tune language models and build the retrieval behind clinical reports.
+
+    skills:
+      - label: Languages
+        details: Python
+      - label: ML
+        details: PyTorch, TensorFlow, scikit-learn, NumPy, Pandas
+      - label: Deep learning
+        details: CNNs, YOLO, SAM, object detection, image classification, ONNX, Transformers, Hugging Face, LoRA / PEFT
+      - label: Retrieval
+        details: embeddings, Sentence Transformers, RAG, Pinecone, FAISS
+      - label: Serving
+        details: Docker, Git, Linux, AWS (EC2, Lambda, ECR, S3)
+
+    experience:
+      - company: Kan Innovations
+        position: AI/ML Engineer
+        location: Mumbai, India
+        start_date: 2025-10
+        end_date: present
+        highlights:
+          - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.
+          - Built the retrieval behind Vidur, the pipeline that writes clinical remarks. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
+          - When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.
+      - company: Kan Innovations
+        position: AI/ML Intern
+        location: Mumbai, India
+        start_date: 2025-05
+        end_date: 2025-10
+        highlights:
+          - Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.
+          - Automated insights that used to be written by hand, cutting that analysis time by 60–80%.
+          - Flask on the device serves the local model. On AWS, worked with Lambda, EC2, S3, and ECR around inference and storage, and fixed production bugs.
+      - company: Future Easy
+        position: Python Developer
+        start_date: 2023-08
+        end_date: 2023-12
+        highlights:
+          - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
+
+    projects:
+      - name: "[Nyay-LLM](https://github.com/pravincoder/Nyay-LLM)"
+        summary: Fine-tuned a 7B model to explain Indian statutes and court procedure in plain language, for a Smart India Hackathon problem.
+        highlights:
+          - A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.
+          - Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, [nyay-llm-7b-gguf](https://huggingface.co/Pravincoder/nyay-llm-7b-gguf). The same 50 held-out prompts compare the fine-tune with the untouched base model.
+      - name: "[SHL Assessment Retrieval](https://github.com/pravincoder/Rag-Recommendation-System)"
+        summary: Semantic search over an assessment catalogue, scored with standard retrieval metrics.
+        highlights:
+          - Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.
+          - Measured quality with Recall@K and MAP@K.
+
+    education:
+      - institution: Universal College of Engineering, University of Mumbai
+        area: Computer Engineering
+        degree: B.E.
+        location: Mumbai, India
+        start_date: 2021
+        end_date: 2025
+
+    "Leadership & Achievements":
+      - bullet: Head of Machine Learning, Google Developer Student Club (2023–2024). Mentored 100+ students and ran hands-on ML and Generative AI sessions.
+      - bullet: Technical Head, Entrepreneurship Cell (2022–2024). AIR 8, National Entrepreneurship Challenge, IIT Bombay (2022–23).
+      - bullet: IIT Bombay Eureka Round 2 participant, for our pitch deck and idea.
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.5in
+    bottom_margin: 0.45in
+    left_margin: 0.62in
+    right_margin: 0.62in
+    show_footer: true
+    show_top_note: false
+  colors:
+    name: rgb(0, 45, 95)
+    headline: rgb(10, 102, 194)
+    connections: rgb(30, 30, 30)
+    section_titles: rgb(0, 45, 95)
+    links: rgb(10, 102, 194)
+  typography:
+    alignment: left
+    line_spacing: 0.42em
+    font_size:
+      body: 10pt
+      name: 22pt
+      headline: 11pt
+  header:
+    connections:
+      phone_number_format: international
+      separator: " | "
+      show_icons: false
+      space_between_connections: 0.35cm
+  section_titles:
+    type: with_partial_line
+    space_above: 0.28cm
+    space_below: 0.1cm
+  sections:
+    space_between_regular_entries: 0.35em
+    space_between_text_based_entries: 0.12em
+  templates:
+    education_entry:
+      main_column: |-
+        **INSTITUTION**
+        DEGREE in AREA
+      degree_column: null
+      date_and_location_column: |-
+        LOCATION
+        DATE
+
+locale:
+  language: english
+
+settings:
+  current_date: today
+  pdf_title: Pravin Maurya - ML Engineer
+  render_command:
+    output_folder: rendercv_output/ml_engineer
