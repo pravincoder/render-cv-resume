@@ -10,31 +10,31 @@
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
-  page-top-margin: 0.6in,
-  page-bottom-margin: 0.55in,
-  page-left-margin: 0.65in,
-  page-right-margin: 0.65in,
+  page-top-margin: 0.5in,
+  page-bottom-margin: 0.5in,
+  page-left-margin: 0.55in,
+  page-right-margin: 0.55in,
   page-show-footer: true,
   page-show-top-note: false,
   colors-body: rgb(0, 0, 0),
-  colors-name: rgb(0, 45, 95),
-  colors-headline: rgb(10, 102, 194),
-  colors-connections: rgb(30, 30, 30),
-  colors-section-titles: rgb(0, 45, 95),
-  colors-links: rgb(10, 102, 194),
-  colors-footer: rgb(128, 128, 128),
-  colors-top-note: rgb(128, 128, 128),
-  typography-line-spacing: 0.55em,
+  colors-name: rgb(0, 51, 102),
+  colors-headline: rgb(0, 51, 102),
+  colors-connections: rgb(40, 40, 40),
+  colors-section-titles: rgb(0, 51, 102),
+  colors-links: rgb(0, 86, 155),
+  colors-footer: rgb(120, 120, 120),
+  colors-top-note: rgb(120, 120, 120),
+  typography-line-spacing: 0.48em,
   typography-alignment: "left",
   typography-date-and-location-column-alignment: right,
-  typography-font-family-body: "Source Sans 3",
-  typography-font-family-name: "Source Sans 3",
-  typography-font-family-headline: "Source Sans 3",
-  typography-font-family-connections: "Source Sans 3",
-  typography-font-family-section-titles: "Source Sans 3",
-  typography-font-size-body: 10.5pt,
-  typography-font-size-name: 22pt,
-  typography-font-size-headline: 11pt,
+  typography-font-family-body: "New Computer Modern",
+  typography-font-family-name: "New Computer Modern",
+  typography-font-family-headline: "New Computer Modern",
+  typography-font-family-connections: "New Computer Modern",
+  typography-font-family-section-titles: "New Computer Modern",
+  typography-font-size-body: 10pt,
+  typography-font-size-name: 20pt,
+  typography-font-size-headline: 10.5pt,
   typography-font-size-connections: 10pt,
   typography-font-size-section-titles: 1.4em,
   typography-small-caps-name: false,
@@ -45,22 +45,22 @@
   typography-bold-headline: false,
   typography-bold-connections: false,
   typography-bold-section-titles: true,
-  links-underline: false,
+  links-underline: true,
   links-show-external-link-icon: false,
   header-alignment: center,
   header-photo-width: 3.5cm,
-  header-space-below-name: 0.7cm,
-  header-space-below-headline: 0.7cm,
-  header-space-below-connections: 0.7cm,
+  header-space-below-name: 0.35cm,
+  header-space-below-headline: 0.3cm,
+  header-space-below-connections: 0.4cm,
   header-connections-hyperlink: true,
   header-connections-show-icons: false,
-  header-connections-display-urls-instead-of-usernames: false,
+  header-connections-display-urls-instead-of-usernames: true,
   header-connections-separator: " | ",
-  header-connections-space-between-connections: 0.35cm,
-  section-titles-type: "with_partial_line",
+  header-connections-space-between-connections: 0.15cm,
+  section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.5pt,
-  section-titles-space-above: 0.45cm,
-  section-titles-space-below: 0.2cm,
+  section-titles-space-above: 0.35cm,
+  section-titles-space-below: 0.18cm,
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.3em,
   sections-space-between-regular-entries: 1.2em,
@@ -68,12 +68,12 @@
   entries-side-space: 0.2cm,
   entries-space-between-columns: 0.1cm,
   entries-allow-page-break: false,
-  entries-short-second-row: true,
+  entries-short-second-row: false,
   entries-degree-width: 1cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0cm,
-  entries-highlights-bullet:  "•" ,
-  entries-highlights-nested-bullet:  "•" ,
+  entries-highlights-bullet:  "◦" ,
+  entries-highlights-nested-bullet:  "◦" ,
   entries-highlights-space-left: 0.15cm,
   entries-highlights-space-above: 0cm,
   entries-highlights-space-between-items: 0cm,
@@ -81,7 +81,7 @@
   date: datetime(
     year: 2026,
     month: 12,
-    day: 7,
+    day: 18,
   ),
 )
 
@@ -94,8 +94,8 @@
   [Mumbai, India],
   [#link("tel:+91-84595-77542", icon: false, if-underline: false, if-color: false)[+91 84595 77542]],
   [#link("mailto:pravincoder@gmail.com", icon: false, if-underline: false, if-color: false)[pravincoder\@gmail.com]],
-  [#link("https://github.com/Pravincoder", icon: false, if-underline: false, if-color: false)[GitHub]],
-  [#link("https://linkedin.com/in/Pravincoder", icon: false, if-underline: false, if-color: false)[LinkedIn]],
+  [#link("https://github.com/pravincoder", icon: false, if-underline: false, if-color: false)[github.com\/pravincoder]],
+  [#link("https://linkedin.com/in/pravincoder", icon: false, if-underline: false, if-color: false)[linkedin.com\/in\/pravincoder]],
 )
 
 
@@ -105,7 +105,7 @@ AI Engineer experienced in building and deploying Generative AI applications, fr
 
 == Skills
 
-#strong[Languages:] Python, JavaScript, TypeScript
+#strong[Languages:] Python, TypeScript
 
 #strong[ML & AI:] PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Transformers, Hugging Face
 
@@ -121,37 +121,47 @@ AI Engineer experienced in building and deploying Generative AI applications, fr
 
 #regular-entry(
   [
-    #strong[Kan Innovations], AI\/ML Engineer
+    #strong[AI\/ML Engineer]
 
-    - Built Vidur, a RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
+    #emph[Kan Innovations]
+
+  ],
+  [
+    #strong[Oct 2025 – present]
+
+    Mumbai, India
+
+  ],
+  main-column-second-row: [
+    - Built Vidur, a clinical RAG pipeline for generating remarks across 9–12 tests per report. Processed 2,500+ reports at approximately ₹6–₹9 per report, with 60–75\% of generated remarks accepted by clinicians without edits.
 
     - A new clinic application can be connected to Vidur without a new pipeline. When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.
 
     - Connected those clinical tools with MCP, and used more than one agent when a single model call was not enough for the report.
 
-    - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.
+    - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows, exporting models to ONNX for a production inference server.
 
     - Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.
 
     - Built an updater for Afora, Ezra Plus, and the rest of the suite. It saves a backup before each update. It is on 100+ devices, and no failed update was reported from that rollout.
 
   ],
-  [
-    Mumbai, India
-
-    Oct 2025 – present
-
-    
-
-    1 year 3 months
-
-  ],
 )
 
 #regular-entry(
   [
-    #strong[Kan Innovations], AI\/ML Intern
+    #strong[AI\/ML Intern]
 
+    #emph[Kan Innovations]
+
+  ],
+  [
+    #strong[May 2025 – Oct 2025]
+
+    Mumbai, India
+
+  ],
+  main-column-second-row: [
     - Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.
 
     - Automated insights that used to be written by hand, cutting that analysis time by 60–80\%.
@@ -161,86 +171,86 @@ AI Engineer experienced in building and deploying Generative AI applications, fr
     - On AWS, worked with Lambda, EC2, DynamoDB, S3, and ECR. Fixed production bugs and cut unused cost.
 
   ],
-  [
-    Mumbai, India
-
-    May 2025 – Oct 2025
-
-    
-
-    6 months
-
-  ],
 )
 
 #regular-entry(
   [
-    #strong[Future Easy], Python Developer
-
-    - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
+    #strong[Python Developer]
 
   ],
   [
-    Aug 2023 – Dec 2023
+    #strong[Aug 2023 – Dec 2023]
 
-    
+  ],
+  main-column-second-row: [
+    #emph[Future Easy]
 
-    5 months
+    - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
 
   ],
 )
 
 == Projects
 
-#regular-entry(
+  #regular-entry(
   [
     #strong[#link("https://github.com/pravincoder/Nyay-LLM")[Nyay-LLM]]
 
+  ],
+  [
+  ],
+  main-column-second-row: [
     #summary[Fine-tuned a 7B model to explain Indian statutes and court procedure in plain language, for a Smart India Hackathon problem.]
 
     - A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.
 
-    - Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, #link("https://huggingface.co/Pravincoder/nyay-llm-7b-gguf")[nyay-llm-7b-gguf]. The same 50 held-out prompts compare the fine-tune with the untouched base model.
+    - Fine-tuned Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA and published local GGUF weights, #link("https://huggingface.co/Pravincoder/nyay-llm-7b-gguf")[nyay-llm-7b-gguf]. Evaluated on 20 held-out prompts via Ollama (CPU), improving ROUGE-L from 0.262 (base qwen2.5:7b) to 0.705 at 3.08 tokens\/sec.
 
-  ],
-  [
   ],
 )
 
-#regular-entry(
+  #regular-entry(
   [
-    #strong[#link("https://github.com/Pravincoder/Stock_Guru")[Stock Guru AI]]
-
-    #summary[CrewAI agents that read a live market and write a stock report.]
-
-    - The agents pull price, volume, and technical indicators, then turn that into a report a person can read.
-
-    - Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.
+    #strong[#link("https://github.com/pravincoder/Stock_Guru")[Stock Guru AI] | #link("https://itegam-jetia.org/journal/index.php/jetia/en/article/view/1816")[Paper]]
 
   ],
   [
+  ],
+  main-column-second-row: [
+    #summary[Multi-agent stock analysis platform on a Django backend, published in ITEGAM-JETIA (Vol. 11, Issue 55).]
+
+    - Orchestrated CrewAI agents for data acquisition (Yahoo Finance API), sentiment analysis, technical indicators, and predictive modeling to generate readable investment reports.
+
+    - Routed select LLM calls to open-source models through Groq and Ollama, keeping paid API costs low.
+
   ],
 )
 
-#regular-entry(
+  #regular-entry(
   [
     #strong[#link("https://github.com/pravincoder/Rag-Recommendation-System")[SHL Assessment Retrieval]]
 
-    #summary[Semantic search over an assessment catalogue, scored with standard retrieval metrics.]
-
-    - Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.
-
-    - Measured quality with Recall\@K and MAP\@K.
-
   ],
   [
+  ],
+  main-column-second-row: [
+    #summary[Semantic search over an assessment catalogue, scored with standard retrieval metrics.]
+
+    - Chunked the scraped SHL catalogue, encoded queries and documents with `all-MiniLM-L6-v2` (Sentence Transformers), and indexed vectors in Pinecone.
+
+    - Built an evaluation harness computing Mean Recall\@K and MAP\@K across K = 5, 10, and 15 against a labeled ground-truth query set.
+
   ],
 )
 
-#regular-entry(
+  #regular-entry(
   [
     #strong[MNA Valuation]
 
+  ],
+  [
+  ],
+  main-column-second-row: [
     #summary[Valuation system for live engagements, designed with a friend. My part was the workflow and who is allowed to act at each step.]
 
     - A maker drafts, a reviewer checks, and a signer signs off. The server refuses a step that was skipped.
@@ -248,24 +258,22 @@ AI Engineer experienced in building and deploying Generative AI applications, fr
     - The system also has a read-only MCP connector for Claude Desktop and Codex. It can answer on project status, pending sign-offs, documents, and activity. It cannot create, edit, or approve.
 
   ],
-  [
-  ],
 )
 
 == Education
 
 #education-entry(
   [
-    #strong[Universal College of Engineering, University of Mumbai]
-
-    B.E. in Computer Engineering
+    #strong[B.E. in Computer Engineering] — Universal College of Engineering, University of Mumbai
 
   ],
   [
+    #strong[2021 – 2025]
+
     Mumbai, India
 
-    2021 – 2025
-
+  ],
+  main-column-second-row: [
   ],
 )
 

@@ -5,20 +5,18 @@ cv:
   location: Mumbai, India
   phone: "+91 84595 77542"
   email: pravincoder@gmail.com
-  custom_connections:
-    - placeholder: GitHub
-      url: https://github.com/Pravincoder
-      fontawesome_icon: github
-    - placeholder: LinkedIn
-      url: https://linkedin.com/in/Pravincoder
-      fontawesome_icon: linkedin
+  social_networks:
+    - network: GitHub
+      username: pravincoder
+    - network: LinkedIn
+      username: pravincoder
   sections:
     summary:
       - AI Engineer experienced in building and deploying Generative AI applications, from experimentation to production. Built Vidur, a healthcare RAG pipeline for clinical reports. Also experienced in LLM fine-tuning, multi-agent systems, MCP integrations, computer vision, and model deployment.
 
     skills:
       - label: Languages
-        details: Python, JavaScript, TypeScript
+        details: Python, TypeScript
       - label: ML & AI
         details: PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Transformers, Hugging Face
       - label: LLM & RAG
@@ -37,10 +35,10 @@ cv:
         start_date: 2025-10
         end_date: present
         highlights:
-          - Built Vidur, a RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
+          - Built Vidur, a clinical RAG pipeline for generating remarks across 9–12 tests per report. Processed 2,500+ reports at approximately ₹6–₹9 per report, with 60–75% of generated remarks accepted by clinicians without edits.
           - A new clinic application can be connected to Vidur without a new pipeline. When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.
           - Connected those clinical tools with MCP, and used more than one agent when a single model call was not enough for the report.
-          - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.
+          - Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows, exporting models to ONNX for a production inference server.
           - Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.
           - Built an updater for Afora, Ezra Plus, and the rest of the suite. It saves a backup before each update. It is on 100+ devices, and no failed update was reported from that rollout.
       - company: Kan Innovations
@@ -65,17 +63,17 @@ cv:
         summary: Fine-tuned a 7B model to explain Indian statutes and court procedure in plain language, for a Smart India Hackathon problem.
         highlights:
           - A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.
-          - Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, [nyay-llm-7b-gguf](https://huggingface.co/Pravincoder/nyay-llm-7b-gguf). The same 50 held-out prompts compare the fine-tune with the untouched base model.
-      - name: "[Stock Guru AI](https://github.com/Pravincoder/Stock_Guru)"
-        summary: CrewAI agents that read a live market and write a stock report.
+          - Fine-tuned Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA and published local GGUF weights, [nyay-llm-7b-gguf](https://huggingface.co/Pravincoder/nyay-llm-7b-gguf). Evaluated on 20 held-out prompts via Ollama (CPU), improving ROUGE-L from 0.262 (base qwen2.5:7b) to 0.705 at 3.08 tokens/sec.
+      - name: "[Stock Guru AI](https://github.com/pravincoder/Stock_Guru) | [Paper](https://itegam-jetia.org/journal/index.php/jetia/en/article/view/1816)"
+        summary: Multi-agent stock analysis platform on a Django backend, published in ITEGAM-JETIA (Vol. 11, Issue 55).
         highlights:
-          - The agents pull price, volume, and technical indicators, then turn that into a report a person can read.
-          - Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.
+          - Orchestrated CrewAI agents for data acquisition (Yahoo Finance API), sentiment analysis, technical indicators, and predictive modeling to generate readable investment reports.
+          - Routed select LLM calls to open-source models through Groq and Ollama, keeping paid API costs low.
       - name: "[SHL Assessment Retrieval](https://github.com/pravincoder/Rag-Recommendation-System)"
         summary: Semantic search over an assessment catalogue, scored with standard retrieval metrics.
         highlights:
-          - Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.
-          - Measured quality with Recall@K and MAP@K.
+          - Chunked the scraped SHL catalogue, encoded queries and documents with `all-MiniLM-L6-v2` (Sentence Transformers), and indexed vectors in Pinecone.
+          - Built an evaluation harness computing Mean Recall@K and MAP@K across K = 5, 10, and 15 against a labeled ground-truth query set.
       - name: MNA Valuation
         summary: Valuation system for live engagements, designed with a friend. My part was the workflow and who is allowed to act at each step.
         highlights:
@@ -97,47 +95,73 @@ cv:
       - bullet: "Merged pull request to crewAI-examples: [PR 187](https://github.com/crewAIInc/crewAI-examples/pull/187). Added the missing expected_output on the starter template and a README for Crew, Task, and Agent."
 
 design:
-  theme: classic
+  theme: sb2nov
   page:
     size: a4
-    top_margin: 0.6in
-    bottom_margin: 0.55in
-    left_margin: 0.65in
-    right_margin: 0.65in
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.55in
+    right_margin: 0.55in
     show_footer: true
     show_top_note: false
   colors:
-    name: rgb(0, 45, 95)
-    headline: rgb(10, 102, 194)
-    connections: rgb(30, 30, 30)
-    section_titles: rgb(0, 45, 95)
-    links: rgb(10, 102, 194)
+    body: rgb(0, 0, 0)
+    name: rgb(0, 51, 102)
+    headline: rgb(0, 51, 102)
+    connections: rgb(40, 40, 40)
+    section_titles: rgb(0, 51, 102)
+    links: rgb(0, 86, 155)
+    footer: rgb(120, 120, 120)
+    top_note: rgb(120, 120, 120)
+  links:
+    underline: true
+    show_external_link_icon: false
   typography:
     alignment: left
-    line_spacing: 0.55em
+    line_spacing: 0.48em
+    font_family:
+      body: New Computer Modern
+      name: New Computer Modern
+      headline: New Computer Modern
+      connections: New Computer Modern
+      section_titles: New Computer Modern
     font_size:
-      body: 10.5pt
-      name: 22pt
-      headline: 11pt
+      body: 10pt
+      name: 20pt
+      headline: 10.5pt
   header:
+    alignment: center
+    space_below_name: 0.35cm
+    space_below_headline: 0.3cm
+    space_below_connections: 0.4cm
     connections:
       phone_number_format: international
       separator: " | "
       show_icons: false
-      space_between_connections: 0.35cm
+      display_urls_instead_of_usernames: true
+      space_between_connections: 0.15cm
   section_titles:
-    type: with_partial_line
-    space_above: 0.45cm
-    space_below: 0.2cm
+    type: with_full_line
+    line_thickness: 0.5pt
+    space_above: 0.35cm
+    space_below: 0.18cm
   templates:
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        *COMPANY*
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: |-
+        **DATE**
+        LOCATION
     education_entry:
       main_column: |-
-        **INSTITUTION**
-        DEGREE in AREA
+        **DEGREE in AREA** — INSTITUTION
       degree_column: null
       date_and_location_column: |-
+        **DATE**
         LOCATION
-        DATE
 
 locale:
   language: english

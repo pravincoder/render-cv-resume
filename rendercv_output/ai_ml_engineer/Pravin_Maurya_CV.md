@@ -3,13 +3,15 @@
 - Phone: +91 84595 77542
 - Email: [pravincoder@gmail.com](mailto:pravincoder@gmail.com)
 - Location: Mumbai, India
+- GitHub: [pravincoder](https://github.com/pravincoder)
+- LinkedIn: [pravincoder](https://linkedin.com/in/pravincoder)
 
 
 # Summary
 AI Engineer experienced in building and deploying Generative AI applications, from experimentation to production. Built Vidur, a healthcare RAG pipeline for clinical reports. Also experienced in LLM fine-tuning, multi-agent systems, MCP integrations, computer vision, and model deployment.
 
 # Skills
-**Languages:** Python, JavaScript, TypeScript
+**Languages:** Python, TypeScript
 
 **ML & AI:** PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Transformers, Hugging Face
 
@@ -22,23 +24,21 @@ AI Engineer experienced in building and deploying Generative AI applications, fr
 **Cloud:** AWS (EC2, Lambda, ECR, S3, DynamoDB, Bedrock)
 
 # Experience
-## **Kan Innovations**, AI/ML Engineer
+## **AI/ML Engineer**
+
+**Oct 2025 – present**
 
 Mumbai, India
 
-Oct 2025 – present
+*Kan Innovations*
 
-
-
-1 year 3 months
-
-- Built Vidur, a RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.
+- Built Vidur, a clinical RAG pipeline for generating remarks across 9–12 tests per report. Processed 2,500+ reports at approximately ₹6–₹9 per report, with 60–75% of generated remarks accepted by clinicians without edits.
 
 - A new clinic application can be connected to Vidur without a new pipeline. When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.
 
 - Connected those clinical tools with MCP, and used more than one agent when a single model call was not enough for the report.
 
-- Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.
+- Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows, exporting models to ONNX for a production inference server.
 
 - Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.
 
@@ -46,15 +46,13 @@ Oct 2025 – present
 
 
 
-## **Kan Innovations**, AI/ML Intern
+## **AI/ML Intern**
+
+**May 2025 – Oct 2025**
 
 Mumbai, India
 
-May 2025 – Oct 2025
-
-
-
-6 months
+*Kan Innovations*
 
 - Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.
 
@@ -66,13 +64,11 @@ May 2025 – Oct 2025
 
 
 
-## **Future Easy**, Python Developer
+## **Python Developer**
 
-Aug 2023 – Dec 2023
+**Aug 2023 – Dec 2023**
 
-
-
-5 months
+*Future Easy*
 
 - Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.
 
@@ -85,17 +81,17 @@ Fine-tuned a 7B model to explain Indian statutes and court procedure in plain la
 
 - A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.
 
-- Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, [nyay-llm-7b-gguf](https://huggingface.co/Pravincoder/nyay-llm-7b-gguf). The same 50 held-out prompts compare the fine-tune with the untouched base model.
+- Fine-tuned Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA and published local GGUF weights, [nyay-llm-7b-gguf](https://huggingface.co/Pravincoder/nyay-llm-7b-gguf). Evaluated on 20 held-out prompts via Ollama (CPU), improving ROUGE-L from 0.262 (base qwen2.5:7b) to 0.705 at 3.08 tokens/sec.
 
 
 
-## **[Stock Guru AI](https://github.com/Pravincoder/Stock_Guru)**
+## **[Stock Guru AI](https://github.com/pravincoder/Stock_Guru) | [Paper](https://itegam-jetia.org/journal/index.php/jetia/en/article/view/1816)**
 
-CrewAI agents that read a live market and write a stock report.
+Multi-agent stock analysis platform on a Django backend, published in ITEGAM-JETIA (Vol. 11, Issue 55).
 
-- The agents pull price, volume, and technical indicators, then turn that into a report a person can read.
+- Orchestrated CrewAI agents for data acquisition (Yahoo Finance API), sentiment analysis, technical indicators, and predictive modeling to generate readable investment reports.
 
-- Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.
+- Routed select LLM calls to open-source models through Groq and Ollama, keeping paid API costs low.
 
 
 
@@ -103,9 +99,9 @@ CrewAI agents that read a live market and write a stock report.
 
 Semantic search over an assessment catalogue, scored with standard retrieval metrics.
 
-- Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.
+- Chunked the scraped SHL catalogue, encoded queries and documents with `all-MiniLM-L6-v2` (Sentence Transformers), and indexed vectors in Pinecone.
 
-- Measured quality with Recall@K and MAP@K.
+- Built an evaluation harness computing Mean Recall@K and MAP@K across K = 5, 10, and 15 against a labeled ground-truth query set.
 
 
 
@@ -120,13 +116,11 @@ Valuation system for live engagements, designed with a friend. My part was the w
 
 
 # Education
-## **Universal College of Engineering, University of Mumbai**
+## **B.E. in Computer Engineering** — Universal College of Engineering, University of Mumbai
+**2021 – 2025**
+
+
 Mumbai, India
-
-
-2021 – 2025
-
-B.E. in Computer Engineering
 
 
 

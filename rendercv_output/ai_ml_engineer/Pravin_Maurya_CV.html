@@ -44,24 +44,26 @@
         <li>Phone: +91 84595 77542</li>
         <li>Email: <a href="mailto:pravincoder@gmail.com">pravincoder@gmail.com</a></li>
         <li>Location: Mumbai, India</li>
+        <li>GitHub: <a href="https://github.com/pravincoder">pravincoder</a></li>
+        <li>LinkedIn: <a href="https://linkedin.com/in/pravincoder">pravincoder</a></li>
         </ul>
         <h1>Summary</h1>
         <p>AI Engineer experienced in building and deploying Generative AI applications, from experimentation to production. Built Vidur, a healthcare RAG pipeline for clinical reports. Also experienced in LLM fine-tuning, multi-agent systems, MCP integrations, computer vision, and model deployment.</p>
         <h1>Skills</h1>
-        <p><strong>Languages:</strong> Python, JavaScript, TypeScript</p>
+        <p><strong>Languages:</strong> Python, TypeScript</p>
         <p><strong>ML &amp; AI:</strong> PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Transformers, Hugging Face</p>
         <p><strong>LLM &amp; RAG:</strong> RAG, LoRA / PEFT, LangChain, CrewAI, MCP, n8n, Pinecone, FAISS, Sentence Transformers</p>
         <p><strong>Computer Vision:</strong> YOLO, SAM, CNNs, object detection, image classification, ONNX</p>
         <p><strong>Backend &amp; DevOps:</strong> Flask, Django, FastAPI, REST APIs, Docker, GitHub Actions, Git, Linux</p>
         <p><strong>Cloud:</strong> AWS (EC2, Lambda, ECR, S3, DynamoDB, Bedrock)</p>
         <h1>Experience</h1>
-        <h2><strong>Kan Innovations</strong>, AI/ML Engineer</h2>
+        <h2><strong>AI/ML Engineer</strong></h2>
+        <p><strong>Oct 2025 – present</strong></p>
         <p>Mumbai, India</p>
-        <p>Oct 2025 – present</p>
-        <p>1 year 3 months</p>
+        <p><em>Kan Innovations</em></p>
         <ul>
         <li>
-        <p>Built Vidur, a RAG pipeline that writes clinical remarks for clinics and hospitals. It has produced 2,500+ reports, covering 9–12 tests each, at about ₹6–₹9 per report.</p>
+        <p>Built Vidur, a clinical RAG pipeline for generating remarks across 9–12 tests per report. Processed 2,500+ reports at approximately ₹6–₹9 per report, with 60–75% of generated remarks accepted by clinicians without edits.</p>
         </li>
         <li>
         <p>A new clinic application can be connected to Vidur without a new pipeline. When a clinician edits a remark, the original and the correction are both saved, so a later fine-tune has real edits to learn from.</p>
@@ -70,7 +72,7 @@
         <p>Connected those clinical tools with MCP, and used more than one agent when a single model call was not enough for the report.</p>
         </li>
         <li>
-        <p>Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows. The trained models are converted to ONNX and served from a production inference server.</p>
+        <p>Shipped YOLO detection and SAM segmentation of foot ulcers, corns, and calluses into real patient workflows, exporting models to ONNX for a production inference server.</p>
         </li>
         <li>
         <p>Patient data is encrypted on the way from the device to the server. Identifiers are stored as hashes, and only the same computer can turn a hash back into the patient.</p>
@@ -79,10 +81,10 @@
         <p>Built an updater for Afora, Ezra Plus, and the rest of the suite. It saves a backup before each update. It is on 100+ devices, and no failed update was reported from that rollout.</p>
         </li>
         </ul>
-        <h2><strong>Kan Innovations</strong>, AI/ML Intern</h2>
+        <h2><strong>AI/ML Intern</strong></h2>
+        <p><strong>May 2025 – Oct 2025</strong></p>
         <p>Mumbai, India</p>
-        <p>May 2025 – Oct 2025</p>
-        <p>6 months</p>
+        <p><em>Kan Innovations</em></p>
         <ul>
         <li>
         <p>Built the retrieval path for Vidur's structured medical reports, including the checks that run before a report goes out.</p>
@@ -97,9 +99,9 @@
         <p>On AWS, worked with Lambda, EC2, DynamoDB, S3, and ECR. Fixed production bugs and cut unused cost.</p>
         </li>
         </ul>
-        <h2><strong>Future Easy</strong>, Python Developer</h2>
-        <p>Aug 2023 – Dec 2023</p>
-        <p>5 months</p>
+        <h2><strong>Python Developer</strong></h2>
+        <p><strong>Aug 2023 – Dec 2023</strong></p>
+        <p><em>Future Easy</em></p>
         <ul>
         <li>Built search over academic documents longer than 1,000 pages. Files were split into chunks, embedded, and retrieved by meaning, and I tuned that retrieval so a long document still came back quickly.</li>
         </ul>
@@ -111,27 +113,27 @@
         <p>A general chat model invents case names. Each training row is the question plus the source passage, and the loss is only on the answer, so the model is trained to stay with the text it was shown.</p>
         </li>
         <li>
-        <p>Fit Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA, then published the weights as a GGUF that runs locally, <a href="https://huggingface.co/Pravincoder/nyay-llm-7b-gguf">nyay-llm-7b-gguf</a>. The same 50 held-out prompts compare the fine-tune with the untouched base model.</p>
+        <p>Fine-tuned Qwen 2.5 7B on a Colab T4 with 4-bit QLoRA and published local GGUF weights, <a href="https://huggingface.co/Pravincoder/nyay-llm-7b-gguf">nyay-llm-7b-gguf</a>. Evaluated on 20 held-out prompts via Ollama (CPU), improving ROUGE-L from 0.262 (base qwen2.5:7b) to 0.705 at 3.08 tokens/sec.</p>
         </li>
         </ul>
-        <h2><strong><a href="https://github.com/Pravincoder/Stock_Guru">Stock Guru AI</a></strong></h2>
-        <p>CrewAI agents that read a live market and write a stock report.</p>
+        <h2><strong><a href="https://github.com/pravincoder/Stock_Guru">Stock Guru AI</a> | <a href="https://itegam-jetia.org/journal/index.php/jetia/en/article/view/1816">Paper</a></strong></h2>
+        <p>Multi-agent stock analysis platform on a Django backend, published in ITEGAM-JETIA (Vol. 11, Issue 55).</p>
         <ul>
         <li>
-        <p>The agents pull price, volume, and technical indicators, then turn that into a report a person can read.</p>
+        <p>Orchestrated CrewAI agents for data acquisition (Yahoo Finance API), sentiment analysis, technical indicators, and predictive modeling to generate readable investment reports.</p>
         </li>
         <li>
-        <p>Some calls go to open-source models through Groq and Ollama, so the paid API bill stays small.</p>
+        <p>Routed select LLM calls to open-source models through Groq and Ollama, keeping paid API costs low.</p>
         </li>
         </ul>
         <h2><strong><a href="https://github.com/pravincoder/Rag-Recommendation-System">SHL Assessment Retrieval</a></strong></h2>
         <p>Semantic search over an assessment catalogue, scored with standard retrieval metrics.</p>
         <ul>
         <li>
-        <p>Chunked the catalogue, embedded it with Sentence Transformers, and stored the vectors in Pinecone.</p>
+        <p>Chunked the scraped SHL catalogue, encoded queries and documents with <code>all-MiniLM-L6-v2</code> (Sentence Transformers), and indexed vectors in Pinecone.</p>
         </li>
         <li>
-        <p>Measured quality with Recall@K and MAP@K.</p>
+        <p>Built an evaluation harness computing Mean Recall@K and MAP@K across K = 5, 10, and 15 against a labeled ground-truth query set.</p>
         </li>
         </ul>
         <h2><strong>MNA Valuation</strong></h2>
@@ -145,10 +147,9 @@
         </li>
         </ul>
         <h1>Education</h1>
-        <h2><strong>Universal College of Engineering, University of Mumbai</strong></h2>
+        <h2><strong>B.E. in Computer Engineering</strong> — Universal College of Engineering, University of Mumbai</h2>
+        <p><strong>2021 – 2025</strong></p>
         <p>Mumbai, India</p>
-        <p>2021 – 2025</p>
-        <p>B.E. in Computer Engineering</p>
         <h1>Leadership &amp; Achievements</h1>
         <ul>
         <li>
